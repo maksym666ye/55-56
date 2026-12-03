@@ -7,6 +7,7 @@ int main() {
     cout << "Введіть друге число\n"; cin >> b;
     switch(op) {
         case 1:
+            result = a + b;
             break;
         case 2:
             break;
